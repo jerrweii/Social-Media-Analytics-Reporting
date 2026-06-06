@@ -1,4 +1,6 @@
-# Social Media Analytics Reusable Skills
+# Social-Media-Analytics-Reporting
+
+Reusable skill playbooks for social media analytics and reporting.
 
 This folder contains repeatable skill playbooks for social media analytics and reporting. Use them as a monthly or quarterly operating system for turning platform data into clear decisions.
 
